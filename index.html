@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Felipe Scalfi | Portfólio</title>
+  <link rel="icon" href="images/icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="inicio">
+  <header class="perfil">
+    <div class="identidade">
+      <div class="rotulo">SENAI</div>
+      <h1>Felipe<br> Scalfi</h1>
+      <figure>
+        <img src="images/fut.jpeg" alt="Felipe Scalfi com a camisa 3 em quadra">
+      </figure>
+      <p>Estudo Desenvolvimento de Sistemas.</p>
+      <a href="#contato" class="btn">Falar comigo</a>
+    </div>
+  </header>
+  <main>
+    <nav aria-label="Seções do portfólio">
+      <a href="#projetos">Projetos</a>
+      <a href="#sobre">Sobre mim</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <section id="projetos">
+      <h2>Projetos</h2>
+      <article>
+        <div class="capa campo"><img src="images/arena.png" alt="Logo da Arena 360"></div>
+        <div>
+          <div class="rotulo">HTML / CSS</div>
+          <h3>Arena 360</h3>
+          <p>Fiz um site de três páginas para apresentar a Arena 360 e seus serviços.</p>
+          <a class="codigo" href="https://github.com/FelipeScalfi/Exercicios_HTML" target="_blank" rel="noopener noreferrer" aria-label="Ver o código da Arena 360 no GitHub">Código no GitHub</a>
+        </div>
+      </article>
+      <article>
+        <div class="capa api"><img src="images/produtos.svg" alt="Métodos da API de produtos"></div>
+        <div>
+          <div class="rotulo">PHP / SQL</div>
+          <h3>Cadastro de produtos</h3>
+          <p>Criei uma API em PHP para cadastrar produtos, alterar preços e consultar ou excluir itens.</p>
+          <a class="codigo" href="https://github.com/FelipeScalfi/ProjetoCRUD" target="_blank" rel="noopener noreferrer" aria-label="Ver o código do cadastro de produtos no GitHub">Código no GitHub</a>
+        </div>
+      </article>
+    </section>
+    <section id="sobre">
+      <h2>Sobre mim</h2>
+      <div class="bio">
+        <p>No SENAI, comecei a criar páginas com HTML e CSS. No projeto de cadastro, aprendi a usar PHP para salvar os produtos no banco de dados.</p>
+        <p>Jogo futsal e futebol de campo pelo Mollon. Também gosto de videogames e de estudar biologia.</p>
+      </div>
+    </section>
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <dl>
+        <dt>HTML e CSS</dt><dd>Estrutura das páginas e layouts responsivos.</dd>
+        <dt>JavaScript</dt><dd>Eventos, validações e interações no navegador.</dd>
+        <dt>PHP e SQL</dt><dd>Cadastro, consulta e atualização de dados.</dd>
+      </dl>
+    </section>
+    <section id="contato">
+      <h2>Contato</h2>
+      <a class="codigo" href="https://github.com/FelipeScalfi">GitHub · @FelipeScalfi</a>
+      <form name="contato" method="post" action="/obrigado.html" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="contato">
+        <input type="text" hidden name="bot-field" tabindex="-1">
+        <label>Nome<input name="nome" required maxlength="100" autocomplete="name"></label>
+        <label>E-mail<input name="email" type="email" autocomplete="email" required></label>
+        <label>Mensagem<textarea name="mensagem" rows="4" maxlength="2000" required></textarea></label>
+        <button class="btn">Enviar mensagem</button>
+      </form>
+    </section>
+    <footer>
+      <span>© Felipe Scalfi</span>
+      <button class="btn-imprimir" onclick="window.print()">Imprimir / PDF</button>
+      <a href="#inicio">Topo</a>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

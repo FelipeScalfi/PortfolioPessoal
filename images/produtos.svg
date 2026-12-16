@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="300" viewBox="60 0 680 300">
+<rect width="800" height="300" fill="#c3c3f5"/>
+<g transform="translate(110 30)" font-family="monospace" font-size="22" fill="#eaf4ff">
+<rect width="580" height="240" rx="16" fill="#091429" stroke="#385a80" stroke-width="2"/>
+<g fill="#61dafe"><circle cx="30" cy="25" r="6"/><circle cx="50" cy="25" r="6"/><circle cx="70" cy="25" r="6"/><text x="396" y="34">produtos.php</text></g>
+<path d="M0 52H580" stroke="#385a80"/>
+<text x="35" y="94" fill="#68eac8">GET<tspan x="196" fill="white">Listar produtos</tspan></text>
+<text x="35" y="132" fill="#61dafe">POST<tspan x="196" fill="white">Cadastrar</tspan></text>
+<text x="35" y="170" fill="#ffcd79">PUT<tspan x="196" fill="white">Atualizar</tspan></text>
+<text x="35" y="208" fill="#ff9ba2">DELETE<tspan x="196" fill="white">Excluir</tspan></text>
+</g></svg>
